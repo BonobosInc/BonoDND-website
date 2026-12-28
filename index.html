@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BonoDND — Offline-first D&amp;D companion</title>
+  <meta name="description" content="BonoDND is an offline-first D&D 5e character manager, spellbook, dice roller and campaign notebook with optional Google Drive backup.">
+  <style>
+    :root { color-scheme: dark; --bg:#12100e; --card:#211d18; --line:#5f4b2f; --gold:#d5a94f; --text:#f2ede2; --muted:#c7bca5; --accent:#7fb8ad; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:radial-gradient(circle at top,#2a2116 0,#12100e 55%); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    main { max-width:860px; margin:0 auto; padding:48px 22px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:42px; }
+    .brand { color:var(--gold); text-decoration:none; font:700 1.5rem Georgia,serif; letter-spacing:.06em; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:20px; }
+    nav a:hover { color:var(--gold); }
+    .hero { padding:36px 0 30px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:700; }
+    h1 { font:700 clamp(2.2rem,6vw,4rem)/1.08 Georgia,serif; margin:12px 0 18px; color:var(--gold); }
+    h2 { font:700 1.5rem/1.2 Georgia,serif; margin-top:0; }
+    .lead { font-size:1.18rem; color:#e4dbc9; max-width:700px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin:28px 0 36px; }
+    .card { background:linear-gradient(145deg,#262019,#1b1814); border:1px solid var(--line); border-radius:14px; padding:20px; }
+    .card h2 { font-size:1.1rem; color:var(--gold); margin-bottom:6px; }
+    .card p { margin:0; color:var(--muted); }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .button { display:inline-block; padding:12px 18px; border-radius:9px; text-decoration:none; font-weight:700; background:var(--gold); color:#1a140b; }
+    .button.secondary { background:transparent; color:var(--gold); border:1px solid var(--line); }
+    footer { border-top:1px solid #3a3024; margin-top:44px; padding-top:20px; color:var(--muted); font-size:.9rem; }
+    footer a, p a { color:var(--gold); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="/">BonoDND</a>
+    <nav><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="privacy.html">Privacy policy</a></nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Offline-first tabletop companion</div>
+    <h1>Your D&amp;D 5e table, close at hand.</h1>
+    <p class="lead">BonoDND is an offline-first character manager, spellbook, dice roller and campaign notebook. Your data lives on your device; optional Google Drive backup keeps an encrypted-in-transit copy in a folder you own.</p>
+    <div class="cta">
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.bonobo.dnd">Get it on Google Play</a>
+      <a class="button secondary" href="https://github.com/BonobosInc/BonoDND">View source on GitHub</a>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="grid">
+      <article class="card"><h2>Characters</h2><p>Ability scores, saves, skills, spell slots, inventory, companions and campaign notes in one local database.</p></article>
+      <article class="card"><h2>Compendium</h2><p>Browse, search and import your own D&amp;D 5e compendium content, including spells, items, creatures and classes.</p></article>
+      <article class="card"><h2>Dice &amp; sessions</h2><p>Automated rolls, quick-roll setups, and table sessions hosted directly between devices on your local network.</p></article>
+      <article class="card"><h2>Backup &amp; restore</h2><p>Create portable local snapshots, or mirror them to a user-selected folder / Google Drive folder. No BonoDND account or developer cloud required.</p></article>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="card">
+      <h2>Privacy by default</h2>
+      <p>BonoDND has no advertising, analytics or developer-operated cloud. Optional Google Drive backup uses the narrow <code>drive.file</code> scope and only accesses backup files created by BonoDND in your own Drive. Read the full <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>BonoDND is an independent tabletop companion. D&amp;D and Dungeons &amp; Dragons are trademarks of Wizards of the Coast. This project is not affiliated with or endorsed by Wizards of the Coast.</p>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/BonobosInc/BonoDND/issues">Contact / support</a> · <a href="https://github.com/BonobosInc/BonoDND">Source code</a></p>
+  </footer>
+</main>
+</body>
+</html>
